@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "techgen-hw-1", "techgen-hw-1\techgen-hw-1.csproj", "{7106FBA2-224E-4221-BE96-D05706E8DB28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "big_numbers", "big_numbers\big_numbers.csproj", "{B09849F6-5788-40B0-B767-679A01CA8E73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mylist", "mylist\mylist.csproj", "{3171D5D6-228E-4D42-9888-D677AE460A0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7106FBA2-224E-4221-BE96-D05706E8DB28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7106FBA2-224E-4221-BE96-D05706E8DB28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7106FBA2-224E-4221-BE96-D05706E8DB28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7106FBA2-224E-4221-BE96-D05706E8DB28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B09849F6-5788-40B0-B767-679A01CA8E73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B09849F6-5788-40B0-B767-679A01CA8E73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B09849F6-5788-40B0-B767-679A01CA8E73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B09849F6-5788-40B0-B767-679A01CA8E73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3171D5D6-228E-4D42-9888-D677AE460A0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3171D5D6-228E-4D42-9888-D677AE460A0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3171D5D6-228E-4D42-9888-D677AE460A0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3171D5D6-228E-4D42-9888-D677AE460A0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
